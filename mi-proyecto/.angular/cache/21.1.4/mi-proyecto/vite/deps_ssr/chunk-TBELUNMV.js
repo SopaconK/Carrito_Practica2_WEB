@@ -1,18 +1,18 @@
 import { createRequire } from 'module';const require = createRequire(import.meta.url);
 import {
-  withHttpTransferCache
-} from "./chunk-D25U5XUX.js";
-import {
   CommonModule,
   PLATFORM_BROWSER_ID
-} from "./chunk-43OZRPO2.js";
+} from "./chunk-6R63YEK3.js";
+import {
+  withHttpTransferCache
+} from "./chunk-ZRL7QLJU.js";
 import {
   DomAdapter,
   XhrFactory,
   getDOM,
   parseCookieValue,
   setRootDomAdapter
-} from "./chunk-XEREPQSU.js";
+} from "./chunk-FBD4L3LU.js";
 import {
   APP_ID,
   ApplicationModule,
@@ -1748,4 +1748,4 @@ export {
   provideClientHydration,
   VERSION
 };
-//# sourceMappingURL=chunk-MHR3EICF.js.map
+//# sourceMappingURL=chunk-TBELUNMV.js.map
