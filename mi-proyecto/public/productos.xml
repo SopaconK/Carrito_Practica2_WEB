@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product>
+    <id>1</id>
+    <name>Smartphone Pro Max</name>
+    <price>999.99</price>
+    <imageUrl>smartphone.jpg</imageUrl>
+    <category>Electrónica</category>
+    <description>Un teléfono potente con cámara de alta resolución.</description>
+    <inStock>true</inStock>
+  </product>
+  
+  <product>
+    <id>2</id>
+    <name>Teclado Mecánico RGB</name>
+    <price>75.50</price>
+    <imageUrl>teclado.jpg</imageUrl>
+    <category>Accesorios</category>
+    <description>Interruptores brown y retroiluminación personalizable.</description>
+    <inStock>yes</inStock>
+  </product>
+
+  <product>
+    <id>3</id>
+    <name>Monitor 4K 27"</name>
+    <price>350.00</price>
+    <imageUrl>monitor.jpg</imageUrl>
+    <category>Monitores</category>
+    <description>Resolución Ultra HD para diseño profesional.</description>
+    <inStock>false</inStock>
+  </product>
+   <product>
+    <id>4</id>
+    <name>Audifonos</name>
+    <price>450.00</price>
+    <imageUrl>audifono.jpg</imageUrl>
+    <category>Electronica</category>
+    <description>Buena Calidad</description>
+    <inStock>true</inStock>
+  </product>
+</products>
